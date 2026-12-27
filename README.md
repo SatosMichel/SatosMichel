@@ -2,7 +2,7 @@
 
 **Gestão Financeira + Tecnologia aplicada a negócios**
 
-Profissional com mais de 10 anos de experiência em finanças, controladoria, crédito e cobrança, ERP e automação de processos. Evoluí de Auxiliar de TI a Gerente Administrativo e Financeiro e hoje atuo como **Subgerente em empresa do setor comercial**, liderando equipe de vendas, compras, indicadores e o desenvolvimento de um CRM próprio para reativação de clientes e gestão de carteira.
+Profissional com mais de 10 anos de experiência em finanças, controladoria, crédito e cobrança, ERP e automação de processos. Evoluí de Auxiliar de TI a Gerente Administrativo e Financeiro e hoje atuo como **Subgerente em empresa de atacado e varejo de material elétrico, redes lógicas e CFTV**, liderando equipe de vendas, compras, indicadores e o desenvolvimento de um CRM próprio para reativação de clientes e gestão de carteira.
 
 Minha especialidade é transformar problema operacional em sistema: processo mapeado, dado organizado, rotina automatizada e decisão com número fechado.
 
